@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-14T05:59:13Z",
-  "duration_s": 7.774135856,
+  "timestamp": "2026-12-15T12:20:17Z",
+  "duration_s": 6.084101548,
   "full": true,
   "total_sources": 81,
   "failed_sources": [
@@ -11,112 +11,112 @@
   ],
   "buckets": {
     "accelerate": 61375,
-    "easylist": 505325,
-    "adblock": 670125
+    "easylist": 509707,
+    "adblock": 670298
   },
-  "raw_lines": 3466096,
+  "raw_lines": 3480855,
   "source_contrib": [
     {
       "url": "https://raw.githubusercontent.com/rentianyu/Ad-set-hosts/master/adguard",
-      "bytes": 4912413,
-      "domains": 216399,
-      "duration_s": 0.69056977
-    },
-    {
-      "url": "https://lingeringsound.github.io/adblock_auto/Rules/adblock_auto.txt",
-      "bytes": 9420683,
-      "domains": 214607,
-      "duration_s": 0.482706826
+      "bytes": 4941474,
+      "domains": 217827,
+      "duration_s": 0.50509004
     },
     {
       "url": "https://big.oisd.nl/",
-      "bytes": 4807528,
-      "domains": 214106,
-      "duration_s": 1.73833241
+      "bytes": 4883365,
+      "domains": 217146,
+      "duration_s": 1.403580484
     },
     {
       "url": "https://raw.githubusercontent.com/sjhgvr/oisd/refs/heads/main/oisd_big.txt",
-      "bytes": 4807528,
-      "domains": 214106,
-      "duration_s": 0.619963552
+      "bytes": 4883365,
+      "domains": 217146,
+      "duration_s": 0.30541139
+    },
+    {
+      "url": "https://lingeringsound.github.io/adblock_auto/Rules/adblock_auto.txt",
+      "bytes": 9477635,
+      "domains": 216712,
+      "duration_s": 1.069359419
     },
     {
       "url": "https://filters.adtidy.org/android/filters/15_optimized.txt",
-      "bytes": 5131594,
-      "domains": 203941,
-      "duration_s": 1.069568794
+      "bytes": 5185525,
+      "domains": 205873,
+      "duration_s": 0.300657537
     },
     {
       "url": "https://raw.githubusercontent.com/uniartisan/adblock_list/master/adblock_privacy.txt",
-      "bytes": 18739019,
-      "domains": 155049,
-      "duration_s": 1.801446943
+      "bytes": 18832116,
+      "domains": 158731,
+      "duration_s": 1.75796278
     },
     {
       "url": "https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/adblock.txt",
       "bytes": 9408231,
       "domains": 152018,
-      "duration_s": 1.049080569
+      "duration_s": 0.68607258
     },
     {
       "url": "https://raw.githubusercontent.com/8680/GOODBYEADS/master/data/rules/dns.txt",
       "bytes": 2853224,
       "domains": 121990,
-      "duration_s": 0.39721178
+      "duration_s": 0.268124085
     },
     {
       "url": "https://raw.githubusercontent.com/uniartisan/adblock_list/master/adblock_plus.txt",
-      "bytes": 10996056,
-      "domains": 100288,
-      "duration_s": 1.696734736
+      "bytes": 10946868,
+      "domains": 98092,
+      "duration_s": 0.817902952
     },
     {
       "url": "https://anti-ad.net/easylist.txt",
-      "bytes": 2137137,
-      "domains": 97386,
+      "bytes": 2098340,
+      "domains": 95779,
       "duration_s": 0
     },
     {
       "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
-      "bytes": 8178347,
-      "domains": 93015,
-      "duration_s": 0.734700263
+      "bytes": 8212245,
+      "domains": 93580,
+      "duration_s": 0.46925681
     },
     {
       "url": "https://raw.githubusercontent.com/sjhgvr/oisd/main/abp_small.txt",
-      "bytes": 1448054,
-      "domains": 64849,
-      "duration_s": 0.270024842
+      "bytes": 1540957,
+      "domains": 68523,
+      "duration_s": 0.175177948
     },
     {
       "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
-      "bytes": 2129394,
-      "domains": 52911,
-      "duration_s": 0.135142048
+      "bytes": 2139543,
+      "domains": 53346,
+      "duration_s": 0.050447495
     },
     {
       "url": "https://easylist.to/easylist/easyprivacy.txt",
-      "bytes": 1529686,
-      "domains": 52425,
-      "duration_s": 0.078280704
+      "bytes": 1529858,
+      "domains": 52434,
+      "duration_s": 0.06405769
     },
     {
       "url": "https://easylist-downloads.adblockplus.org/easyprivacy.txt",
-      "bytes": 1455481,
-      "domains": 49394,
-      "duration_s": 0.068114727
+      "bytes": 1455451,
+      "domains": 49396,
+      "duration_s": 0.042523619
     },
     {
       "url": "https://lingeringsound.github.io/adblock_auto/Rules/adblock_auto_lite.txt",
-      "bytes": 2771313,
-      "domains": 40435,
-      "duration_s": 0.289815774
+      "bytes": 2737098,
+      "domains": 38919,
+      "duration_s": 0.138228279
     },
     {
       "url": "https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockfilters.txt",
       "bytes": 5998990,
       "domains": 23434,
-      "duration_s": 0.686304995
+      "duration_s": 0.340303125
     },
     {
       "url": "https://github.com/Potterli20/file/releases/download/github-hosts/gfw-hosts.txt",
@@ -126,15 +126,15 @@
     },
     {
       "url": "https://raw.githubusercontent.com/Cats-Team/AdRules/main/adblock_lite.txt",
-      "bytes": 1727669,
-      "domains": 22560,
-      "duration_s": 0.431772048
+      "bytes": 1728393,
+      "domains": 22584,
+      "duration_s": 0.183944339
     },
     {
       "url": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-agh.txt",
-      "bytes": 369846,
-      "domains": 20408,
-      "duration_s": 0.419495723
+      "bytes": 369940,
+      "domains": 20416,
+      "duration_s": 0.152698782
     },
     {
       "url": "https://raw.githubusercontent.com/lingeringsound/10007/main/all",
@@ -144,26 +144,26 @@
     },
     {
       "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_224_Chinese/filter.txt",
-      "bytes": 760426,
-      "domains": 10773,
-      "duration_s": 0.192933824
+      "bytes": 760926,
+      "domains": 10788,
+      "duration_s": 0.032372602
     },
     {
       "url": "https://filters.adtidy.org/extension/ublock/filters/224.txt",
-      "bytes": 720348,
-      "domains": 10689,
-      "duration_s": 0.905848
+      "bytes": 720871,
+      "domains": 10706,
+      "duration_s": 0.189601851
     },
     {
       "url": "https://cdn.jsdelivr.net/gh/sbwml/halflife-list@master/ad.txt",
       "bytes": 582133,
       "domains": 9935,
-      "duration_s": 0.105164133
+      "duration_s": 0.071557472
     },
     {
       "url": "https://easylist-downloads.adblockplus.org/easylistchina.txt",
-      "bytes": 498980,
-      "domains": 9266,
+      "bytes": 499132,
+      "domains": 9276,
       "duration_s": 0
     },
     {
@@ -174,26 +174,26 @@
     },
     {
       "url": "https://secure.fanboy.co.nz/fanboy-annoyance.txt",
-      "bytes": 2192393,
-      "domains": 6568,
-      "duration_s": 0.113589358
+      "bytes": 2192652,
+      "domains": 6569,
+      "duration_s": 0.059885746
     },
     {
       "url": "https://raw.githubusercontent.com/VeleSila/yhosts/master/hosts",
       "bytes": 163921,
       "domains": 6426,
-      "duration_s": 0.004511938
+      "duration_s": 0.008335405
     },
     {
       "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/refs/heads/master/BaseFilter/sections/antiadblock.txt",
-      "bytes": 1125581,
-      "domains": 5999,
+      "bytes": 1127352,
+      "domains": 6005,
       "duration_s": 0
     },
     {
       "url": "https://filters.adtidy.org/windows/filters/224_optimized.txt",
-      "bytes": 354467,
-      "domains": 5515,
+      "bytes": 352969,
+      "domains": 5510,
       "duration_s": 0
     },
     {
@@ -206,35 +206,35 @@
       "url": "https://raw.githubusercontent.com/banbendalao/ADgk/master/ADgk.txt",
       "bytes": 359468,
       "domains": 4840,
-      "duration_s": 0.168523267
+      "duration_s": 0.083834744
     },
     {
       "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/refs/heads/master/BaseFilter/sections/allowlist_stealth.txt",
-      "bytes": 211424,
-      "domains": 3360,
+      "bytes": 211999,
+      "domains": 3367,
       "duration_s": 0
     },
     {
       "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/refs/heads/master/BaseFilter/sections/allowlist.txt",
-      "bytes": 332919,
-      "domains": 2949,
+      "bytes": 333093,
+      "domains": 2951,
       "duration_s": 0
     },
     {
       "url": "https://filters.adtidy.org/extension/ublock/filters/11.txt",
-      "bytes": 538829,
-      "domains": 2932,
-      "duration_s": 0.911560684
+      "bytes": 539459,
+      "domains": 2935,
+      "duration_s": 0.138095154
     },
     {
       "url": "https://easylist.to/easylist/fanboy-annoyance.txt",
-      "bytes": 1742227,
+      "bytes": 1742276,
       "domains": 2778,
-      "duration_s": 0.088787219
+      "duration_s": 0.060259677
     },
     {
       "url": "https://easylist-downloads.adblockplus.org/antiadblockfilters.txt",
-      "bytes": 72833,
+      "bytes": 72853,
       "domains": 2493,
       "duration_s": 0
     },
@@ -242,13 +242,13 @@
       "url": "https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist/raw/refs/heads/main/noai_hosts.txt",
       "bytes": 55329,
       "domains": 2223,
-      "duration_s": 0.259535126
+      "duration_s": 0.200940138
     },
     {
       "url": "https://secure.fanboy.co.nz/fanboy-cookiemonster.txt",
       "bytes": 908659,
       "domains": 1684,
-      "duration_s": 0.203193533
+      "duration_s": 0.078042027
     },
     {
       "url": "https://raw.githubusercontent.com/jdlingyu/ad-wars/master/hosts",
@@ -258,8 +258,8 @@
     },
     {
       "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/refs/heads/master/BaseFilter/sections/adservers.txt",
-      "bytes": 36736,
-      "domains": 1311,
+      "bytes": 36867,
+      "domains": 1317,
       "duration_s": 0
     },
     {
@@ -270,21 +270,21 @@
     },
     {
       "url": "https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-hosts-online.txt",
-      "bytes": 18455,
-      "domains": 638,
-      "duration_s": 0.24895971
+      "bytes": 18122,
+      "domains": 626,
+      "duration_s": 0.154085479
     },
     {
       "url": "https://raw.githubusercontent.com/francis-zhao/quarklist/master/dist/quarklist.txt",
       "bytes": 14619,
       "domains": 577,
-      "duration_s": 0.192474201
+      "duration_s": 0.106877577
     },
     {
       "url": "https://raw.githubusercontent.com/cjx82630/cjxlist/master/cjx-annoyance.txt",
       "bytes": 56286,
       "domains": 576,
-      "duration_s": 0.028315383
+      "duration_s": 0.050900937
     },
     {
       "url": "https://github.com/Potterli20/file/releases/download/github-hosts/Accelerate-Hosts.txt",
@@ -300,7 +300,7 @@
     },
     {
       "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/refs/heads/master/ChineseFilter/sections/antiadblock.txt",
-      "bytes": 43313,
+      "bytes": 43326,
       "domains": 368,
       "duration_s": 0
     },
@@ -308,19 +308,19 @@
       "url": "https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt",
       "bytes": 12383,
       "domains": 352,
-      "duration_s": 0.032385274
+      "duration_s": 0.027986513
     },
     {
       "url": "https://raw.githubusercontent.com/obgnail/chinese-internet-is-dead/master/blocklist.txt",
       "bytes": 104989,
       "domains": 326,
-      "duration_s": 0.06937946
+      "duration_s": 0.073832071
     },
     {
       "url": "https://easylist.to/easylist/fanboy-social.txt",
-      "bytes": 409220,
-      "domains": 298,
-      "duration_s": 0.131375893
+      "bytes": 409211,
+      "domains": 297,
+      "duration_s": 0.115793713
     },
     {
       "url": "https://raw.githubusercontent.com/xinggsf/Adblock-Plus-Rule/master/rule.txt",
@@ -342,15 +342,15 @@
     },
     {
       "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/refs/heads/master/ChineseFilter/sections/adservers.txt",
-      "bytes": 5732,
-      "domains": 199,
+      "bytes": 5758,
+      "domains": 201,
       "duration_s": 0
     },
     {
       "url": "https://raw.githubusercontent.com/596546419/ad-filters-subscriber/main/rule/local-rule.txt",
       "bytes": 6888,
       "domains": 172,
-      "duration_s": 0.170594571
+      "duration_s": 0.107985301
     },
     {
       "url": "https://raw.githubusercontent.com/Noyllopa/NoAppDownload/master/NoAppDownload.txt",
@@ -360,7 +360,7 @@
     },
     {
       "url": "https://raw.githubusercontent.com/JohyC/Hosts/refs/heads/main/hosts.txt",
-      "bytes": 24965,
+      "bytes": 25618,
       "domains": 121,
       "duration_s": 0
     },
@@ -384,7 +384,7 @@
     },
     {
       "url": "https://raw.githubusercontent.com/Clov614/SteamHostSync/main/Hosts",
-      "bytes": 3901,
+      "bytes": 3900,
       "domains": 79,
       "duration_s": 0
     },
@@ -407,6 +407,12 @@
       "duration_s": 0
     },
     {
+      "url": "https://raw.githubusercontent.com/jianboy/github-host/master/hosts",
+      "bytes": 1798,
+      "domains": 42,
+      "duration_s": 0
+    },
+    {
       "url": "https://raw.githubusercontent.com/ineo6/hosts/refs/heads/master/hosts",
       "bytes": 2126,
       "domains": 38,
@@ -416,18 +422,12 @@
       "url": "https://gitlab.com/ineo6/hosts/-/raw/master/next-hosts",
       "bytes": 2126,
       "domains": 38,
-      "duration_s": 0.059084707
+      "duration_s": 0.087787935
     },
     {
       "url": "https://github.com/laylavish/uBlockOrigin-HUGE-AI-Blocklist/raw/refs/heads/main/list.txt",
       "bytes": 230814,
       "domains": 32,
-      "duration_s": 0
-    },
-    {
-      "url": "https://raw.githubusercontent.com/jianboy/github-host/master/hosts",
-      "bytes": 1404,
-      "domains": 31,
       "duration_s": 0
     },
     {
@@ -452,7 +452,7 @@
       "url": "https://github.com/entr0pia/fcm-hosts/raw/fcm/fcm-hosts",
       "bytes": 443,
       "domains": 11,
-      "duration_s": 0.264203837
+      "duration_s": 0.165347037
     },
     {
       "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/refs/heads/master/ChineseFilter/sections/general_elemhide.txt",
@@ -464,7 +464,7 @@
       "url": "https://raw.githubusercontent.com/banbendalao/ADgk/master/kill-baidu-ad.txt",
       "bytes": 3447,
       "domains": 8,
-      "duration_s": 0.157011073
+      "duration_s": 0.077412259
     },
     {
       "url": "https://raw.githubusercontent.com/AdguardTeam/AdguardFilters/refs/heads/master/BaseFilter/sections/banner_sizes.txt",
@@ -476,34 +476,34 @@
       "url": "https://raw.githubusercontent.com/pboymt/Steam520/main/hosts",
       "bytes": 159,
       "domains": 4,
-      "duration_s": 0.109868141
+      "duration_s": 0.089198913
     },
     {
       "url": "https://raw.fgit.ml/lingeringsound/adblock/master/Toutiao_block.txt",
       "bytes": 0,
       "domains": 0,
-      "duration_s": 0.0183589,
+      "duration_s": 0.086728079,
       "error": "Get \"https://raw.fgit.ml/lingeringsound/adblock/master/Toutiao_block.txt\": dial tcp: lookup raw.fgit.ml on 127.0.0.53:53: no such host"
     },
     {
       "url": "https://github-hosts.tinsfox.com/hosts",
       "bytes": 0,
       "domains": 0,
-      "duration_s": 0.066118803,
+      "duration_s": 0.00483644,
       "error": "Get \"https://github-hosts.tinsfox.com/hosts\": dial tcp: lookup github-hosts.tinsfox.com on 127.0.0.53:53: no such host"
     },
     {
       "url": "https://raw.githubusercontent.com/neodevpro/neodevhost/master/lite_adblocker",
       "bytes": 0,
       "domains": 0,
-      "duration_s": 0.097814908,
+      "duration_s": 0.040979578,
       "error": "HTTP 404"
     },
     {
       "url": "https://raw.githubusercontent.com/geoisam/FuckScripts/main/adfuck.txt",
       "bytes": 0,
       "domains": 0,
-      "duration_s": 0.023572895,
+      "duration_s": 0.017011941,
       "error": "HTTP 404"
     }
   ]
